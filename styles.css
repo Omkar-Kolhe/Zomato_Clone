@@ -1,0 +1,672 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: sans-serif;
+}
+
+#first {
+  text-align: center;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  width: 100%;
+  box-shadow: 200px black;
+  overflow: hidden;
+}
+
+video {
+  display: block;
+  position: relative;
+  height: 730px;
+  width: 100rem;
+  left: 0rem;
+  object-fit: cover;
+  z-index: -2;
+  box-shadow: 0px 0px 30px rgba(0, 0, 0, 1); /* shadow around video */
+}
+
+.inner-video {
+  color: white;
+  font-size: x-large;
+  position: absolute;
+  top: 25%;
+}
+
+ul {
+  list-style: none;
+}
+
+.mainn {
+  font-size: 4rem;
+  font-weight: 800;
+}
+
+.brand-name {
+  font-size: 4.3rem;
+  font-style: italic;
+  font-weight: bolder;
+}
+
+.india {
+  font-family: montserrat;
+}
+
+.devicess {
+  position: absolute;
+  height: 100px;
+  width: 100%;
+  /* background-color: black; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  top: 73%;
+}
+
+.ap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 80px;
+  width: 230px;
+  background-color: black;
+  border: 2px solid white;
+  border-radius: 1rem;
+  color: white;
+}
+
+.android {
+  margin-right: 2rem;
+}
+
+.pp {
+  height: 50px;
+  width: 45px;
+  position: relative;
+  right: 1rem;
+}
+
+.s {
+  font-size: 1.8rem;
+}
+
+.exp {
+  font-weight: 500;
+}
+
+.down {
+  font-size: larger;
+  font-weight: 400;
+  position: relative;
+  top: -4rem;
+  color: white;
+  letter-spacing: 0.09rem;
+}
+
+.middle {
+  display: grid;
+  align-items: center;
+  background-image: url(./images/line.avif);
+  background-repeat: no-repeat;
+  background-size: cover;
+  object-fit: cover;
+  overflow: hidden;
+  height: 50rem;
+  width: 100%;
+}
+
+.texttt {
+  position: relative;
+  top: 2rem;
+  text-align: center;
+  display: flex;
+  justify-self: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#better {
+  color: rgb(239 79 95 / var(--tw-text-opacity, 1));
+  font-weight: bold;
+  font-size: 4rem;
+  margin-bottom: 3rem;
+}
+#afterbetter {
+  font-size: 1.7rem;
+  color: rgb(89 99 120 / var(--tw-text-opacity, 1));
+  font-weight: 100;
+}
+
+.navbar {
+  color: rgb(89 99 120 / var(--tw-text-opacity, 1));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 2px 2px 2px 3px black;
+  position: relative;
+  border: 1px solid gray;
+  border-radius: 2rem;
+  height: 100px;
+  top: -7.5rem;
+  left: 20%;
+  width: 60%;
+}
+
+.h {
+  font-size: large;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100px;
+  margin-right: 1rem;
+  width: 17rem;
+}
+
+.big {
+  font-size: 2rem;
+}
+
+.location,
+.calender {
+  border-left: 1px solid black;
+}
+
+.small {
+  font-size: 1.2rem;
+}
+
+.house > img {
+  height: 5rem;
+  width: 4rem;
+}
+.location > img {
+  height: 5rem;
+  width: 4rem;
+}
+.calender > img {
+  height: 4rem;
+  width: 4rem;
+}
+
+.downn {
+  animation: upAndDown 0.8s ease-in-out 0s infinite alternate;
+}
+
+.first > img {
+  height: 2.3rem;
+  width: 3rem;
+}
+
+#tomatoone {
+  position: absolute;
+  top: 78rem;
+  left: 13rem;
+}
+
+#tomatotwo {
+  position: absolute;
+  top: 58.5rem;
+  right: 10rem;
+}
+
+.second > img {
+  height: 15rem;
+  width: 15rem;
+}
+
+#burger {
+  position: absolute;
+  top: 57rem;
+  left: 16rem;
+}
+
+.fourth > img {
+  height: 2.3rem;
+  width: 3rem;
+}
+
+#leaf {
+  position: absolute;
+  top: 49rem;
+  left: 35rem;
+}
+
+.third > img {
+  height: 15rem;
+  width: 15rem;
+}
+
+#pizza {
+  position: absolute;
+  top: 60rem;
+  right: 17rem;
+}
+
+.fifth > img {
+  height: 15rem;
+  width: 15rem;
+}
+
+#momo {
+  position: absolute;
+  top: 44rem;
+  right: 18rem;
+}
+
+#phone {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  height: 40rem;
+  background-color: #fff3f4;
+}
+
+#what {
+  height: 20rem;
+  width: 50rem;
+  display: flex;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#what > .first {
+  color: rgb(239 79 95 / var(--tw-text-opacity, 1));
+  font-weight: bold;
+  font-size: 4rem;
+}
+
+#what :nth-child(2){
+    margin-top: 1.5rem;
+ font-size: 1.5rem;
+  color: rgb(89 99 120 / var(--tw-text-opacity, 1));
+  font-weight: 100;
+}
+
+
+#menu {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr; 
+  gap: 3rem;
+  align-items: center;
+  justify-content: center;
+}
+/* Style for left and right groups of feature boxes */
+#box-left, #box-right {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+
+/* Each feature box consistent sizing */
+#box-left .boxx, 
+#box-right .boxx {
+  width: 8rem;
+  height: 8rem;
+  background: white;
+  border: 1px solid #7d7a7a;
+  border-radius: 1rem;
+  box-shadow: 1px 1px 4px rgba(0,0,0,0.2);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+#box-left .boxx img,
+#box-right .boxx img {
+  width: 3.5rem;
+  height: 3.5rem;
+  margin-bottom: 0.5rem;
+}
+
+#box-left .boxx p,
+#box-right .boxx p {
+  font-size: 0.9rem;
+  font-weight: 500;
+  text-align: center;
+}
+
+#boxf{
+    position: absolute;
+    top:126rem;
+    left:26rem;
+}
+#box{
+    position: relative;
+    top:-15rem;
+    left:14rem;
+}
+
+#box2{
+    position: relative;
+    display: flex;
+   justify-content: center;
+   align-items: center;
+}
+
+#box2 > img{
+    position: relative;
+    height: 22rem;
+    width: 22rem;
+}
+
+#box2 > div{
+    position: absolute;
+    display: flex;
+    align-self: center;
+    justify-content: center;
+    flex-direction: column;
+    height: 10rem;
+    width: 8.5rem;
+    border-radius: 1rem;
+    background-color: white;
+    border:0.2px solid rgb(125, 122, 122);
+    box-shadow:1px 1px 1px 1px gray;
+    top: 8rem;
+}
+
+#box2 > div :nth-child(2){
+    text-align: center;
+    font-weight: 500;
+}
+
+.cardd{
+    height: 70rem;
+}
+.cardd > #eternal{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    height:30rem;   
+}
+
+#eternal :nth-child(2){
+   color:gray;
+    position: relative;
+    top:3rem;
+    font-size: 2rem;
+}
+
+#cards{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 40rem;
+}
+
+.boxes{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:1rem;
+    height: 25rem;
+    width: 80%;
+}
+
+.c{
+    background-color: beige;
+    border-radius:2rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-size:1.2rem;
+}
+
+.bold{
+    position: relative;
+    top:-1rem;
+    font-weight: bold;
+}
+
+.grey{
+    text-align: center;
+    color:rgb(108, 91, 91);
+}
+
+.sa{
+    position: relative;
+    top:2rem;
+    font-weight: 500;
+}
+
+.c > img{
+    position: relative;
+    top:-2rem;
+    height: 8rem;
+    width: 8rem;
+    border-radius: 2rem;
+}
+
+.c:hover{
+    transform: scale(1.05);
+}
+
+.card1{
+    border:3px solid rgb(239, 68, 96);
+    background-color: rgb(239, 155, 148);
+}
+.card2{
+    border:3px solid rgb(238, 238, 19);
+    background-color: rgb(241, 239, 149);
+}
+.card3{
+    border:3px solid purple;
+    background-color: rgb(255, 168, 236);
+}
+.card4{
+    border:3px solid rgb(239, 68, 96);
+    background-color: rgb(255, 168, 168);
+}
+
+.download{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 30rem;
+}
+
+.download > div{
+    height: 25rem;
+    background-color:#fff3f4;
+    width: 75%;
+    border:4px solid pink;
+    border-radius: 3rem;
+}
+
+#down{
+    height:25rem;
+    width:40rem;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.h{
+    font-size: 2.5rem;
+    width:30rem;
+    font-weight: 700;
+}
+
+.expp{
+    font-size:1.3rem;
+    color:#685e5f;
+}
+
+.androidd{
+    position: absolute;
+    top:225rem;
+    left:20rem
+}
+.androidd{
+    position: absolute;
+    top:225rem;
+    left:20rem
+}
+
+.applee{
+    position: relative;
+    left:70%;
+    bottom: -10%;
+}
+
+footer{
+    color: white;
+    height: 40rem;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
+.namee{
+    height: 10rem;
+    width:50%;
+    display: flex;
+    justify-content: start;
+    align-items: end;
+}
+
+.namee > p{
+    font-size: 4rem;
+    font-style: italic;
+    font-weight: 700;
+    font-family: roboto;
+}
+
+.fott{
+    display: grid;
+    grid-template-columns: repeat(4,1fr);
+    gap:2px;
+    width:50%;
+    height: 20rem;
+}
+
+.info{
+   
+    height: 20rem;
+    width: 12rem;
+    display: flex;
+    flex-direction: column;
+    text-align: start;
+    
+}
+
+.info > p{
+    padding: 0.5rem;
+}
+
+.spe{
+    font-weight: bold;
+    font-size: 1.1rem;
+}
+
+.sp{
+    color:rgb(170, 170, 170);
+}
+
+.copy{
+    font-size: 0.62rem;
+    height:10rem;
+    width:50%;
+}
+
+hr{
+    
+    color:rgb(170, 170, 170);
+}
+
+.mobile{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    right:18rem;
+    height: 24rem;
+    width:20rem;
+}
+
+.mobile > img{
+    height: 24rem;
+    width:20rem;
+}
+
+.mobile > div{
+    position: absolute;
+    height: 10rem;
+    width: 10rem;
+
+    border-radius: 2rem;
+    background-color: red;
+}
+
+.qr > img{
+    height: 10rem;
+}
+
+.mobile > p{
+    font-size: larger;
+    font-weight: 600;
+    position: absolute;
+    width: 14rem;
+    top:4rem;
+    left:5rem;
+}
+
+.box1{
+  position: relative;
+  left: -10rem;
+  top:10rem;
+}
+.box2{
+  position: relative;
+ 
+}
+
+.box4{
+  position: relative;
+  top:-8rem;
+  left:-10rem;
+}
+
+.box5{
+  position: relative;
+  left:10rem;
+  top:9rem;
+}
+.box8{
+  position: relative;
+  left:10rem;
+  top:-10.5rem;
+}
+
+#what{
+  position: relative;
+  top: 6rem;
+}
+
+#menu{
+  position: relative;
+  top:1rem;
+}
+
+.copy{
+  font-size: 0.8rem;
+}
+
+@keyframes upAndDown {
+  0% {
+    transform: translateY(0);
+  }
+  100% {
+    transform: translateY(20px);
+  }
+}
